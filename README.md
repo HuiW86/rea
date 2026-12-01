@@ -4,9 +4,7 @@
 
 # REA: Reverse Engineer Anything
 
-### One MCP for reverse engineering across binaries, applications, and runtime behavior.
-
-**See a feature you like. Understand how it works, down to the binary level.**
+Use REA to document how software behaves and trace conclusions back to observations. The CLI and MCP share the same analysis workflows. Read the [CLI guide](docs/cli.md) for the terminal interface or the [简体中文说明](README_zh.md) for the Chinese guide.
 
 [![npm version](https://img.shields.io/npm/v/rea-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/rea-agents)
 [![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](docs/mcp-contracts.md#generated-catalog)
